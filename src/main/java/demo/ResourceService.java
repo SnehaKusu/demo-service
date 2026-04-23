@@ -30,7 +30,7 @@ public class ResourceService {
             }
         }).start();
 
-        return "Request accepted for " + resourceName;
+        return "Request created for " + resourceName;
     }
 
     public String getStatus(String resourceName) {
